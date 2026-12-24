@@ -74,6 +74,3 @@ npx tsc
 - **Event Listeners:** Handles button clicks and answer selection.
 - **Type Annotations:** Defines the expected data types of variables and functions.
 - **Array Methods:** Uses `map`, `forEach`, and `some` to work with quiz data.
-
-## Author
-Developed as part of the vComply Engineering Apprenticeship – Milestone 2, Assignment 3.

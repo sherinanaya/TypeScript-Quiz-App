@@ -1,0 +1,32 @@
+
+body {
+    font-family: Arial;
+    padding: 30px;
+    background: #f4f4f4;
+}
+
+#app {
+    background: white;
+    padding: 20px;
+    max-width: 500px;
+    margin: auto;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.option {
+    display: block;
+    width: 100%;
+}
+
+.selected {
+    background: lightblue;
+}
+
+#message {
+    color: red;
+}

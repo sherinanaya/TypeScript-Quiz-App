@@ -162,6 +162,8 @@ function calculateScore(): QuizResult {
 }
 
 // 10. Display results and review
+
+// 10. Display results and review
 function showResults(): void {
 
     const result = calculateScore();
@@ -177,9 +179,9 @@ function showResults(): void {
 
         ${questions.map((q, index) => `
             <p>
-                ${q.question}<br>
-                Your Answer: ${selectedAnswers[index]}<br>
-                Correct Answer: ${q.correctAnswer}
+                ${escapeHTML(q.question)}<br>
+                Your Answer: ${escapeHTML(selectedAnswers[index] ?? "Not answered")}<br>
+                Correct Answer: ${escapeHTML(q.correctAnswer)}
             </p>
         `).join("")}
 
@@ -189,6 +191,7 @@ function showResults(): void {
     // 11. Restart the quiz
     document.getElementById("restart")!.addEventListener("click", restartQuiz);
 }
+
 
 // 12. Reset all quiz data
 function restartQuiz(): void {

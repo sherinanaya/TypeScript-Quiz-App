@@ -121,6 +121,7 @@ function calculateScore() {
     };
 }
 // 10. Display results and review
+// 10. Display results and review
 function showResults() {
     const result = calculateScore();
     app.innerHTML = `
@@ -134,9 +135,9 @@ function showResults() {
 
         ${questions.map((q, index) => `
             <p>
-                ${q.question}<br>
-                Your Answer: ${selectedAnswers[index]}<br>
-                Correct Answer: ${q.correctAnswer}
+                ${escapeHTML(q.question)}<br>
+                Your Answer: ${escapeHTML(selectedAnswers[index] ?? "Not answered")}<br>
+                Correct Answer: ${escapeHTML(q.correctAnswer)}
             </p>
         `).join("")}
 
